@@ -4,4 +4,6 @@ Welcome to the FreeScribe wiki!
 
 Developer notes
 
-[development quickstart](development-quickstart)
+[FreeScribe quickstart](development-quickstart)
+[Installer quickstart](installer-quickstart)
+
