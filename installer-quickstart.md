@@ -18,8 +18,13 @@ You may need to create a `dist` folder structure manually; you may place dummy f
 
 dist folder tree:
 ```
-![image](https://github.com/user-attachments/assets/f31a93e3-aab2-4d67-b58c-29c187457fb3)
-
++---freescribe-client-cpu
+|       freescribe-client-cpu.exe
+|       _internal
+|
+\---freescribe-client-nvidia
+        freescribe-client-nvidia.exe
+        _internal
 ```
 
 
