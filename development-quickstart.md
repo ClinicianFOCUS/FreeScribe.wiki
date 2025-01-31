@@ -9,8 +9,8 @@ pip install client_requirements.txt
 pip install client_requirements_nvidia.txt
 ```
 
-# 2. __version__ file
-place a __version__ file in `src/FreeScribe.client` folder with content like `v0.0.9466.alpha`. 
+# 2. `__version__` file
+place a `__version__` file in `src/FreeScribe.client` folder with content like `v0.0.9466.alpha`. 
 
 Otherwise, you'll see error like:
 ![image](https://github.com/user-attachments/assets/2aca9745-59d1-4217-93a5-ac40ea59f00e)
