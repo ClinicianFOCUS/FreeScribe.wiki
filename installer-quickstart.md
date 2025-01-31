@@ -30,3 +30,5 @@ dist folder tree:
 
 4. follow release script to create full installer
 https://github.com/ClinicianFOCUS/FreeScribe/blob/main/.github/workflows/release.yml
+
+Note in the step `Run PyInstaller for NVIDIA`, you need to replace path `C:\hostedtoolcache\windows\Python\3.10.11\x64\lib\site-packages\nvidia:nvidia-drivers` to your own virtual environment.
