@@ -1,3 +1,5 @@
+Note: all paths are relative to the project root folder
+
 # 1. NSIS
 NSIS (Nullsoft Scriptable Install System) is an open-source tool for creating installers.
 
@@ -8,6 +10,16 @@ https://nsis.sourceforge.io/Download
 Use NSIS to open 'scripts/install.nsi'
 ![image](https://github.com/user-attachments/assets/cf2459c9-a7d3-4c47-afde-b9f5f5116d7b)
 
-Compile and test
+# 3. Compile and test
 ![image](https://github.com/user-attachments/assets/555ca309-54e8-4a73-97e5-662b9676f0b4)
+
+You may need to create a `dist` folder structure manually; you may place dummy files there for the sake of installer compilation test. Otherwise errors like this may occur:
+![image](https://github.com/user-attachments/assets/1539d721-33f2-4925-99eb-674e0c0de74a)
+
+dist folder tree:
+```
+![image](https://github.com/user-attachments/assets/f31a93e3-aab2-4d67-b58c-29c187457fb3)
+
+```
+
 
