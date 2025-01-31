@@ -27,4 +27,5 @@ dist folder tree:
         _internal
 ```
 
-
+4. follow release script to create full installer
+https://github.com/ClinicianFOCUS/FreeScribe/blob/main/.github/workflows/release.yml
