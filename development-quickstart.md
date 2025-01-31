@@ -1,3 +1,5 @@
+Note: path is relative to project root folder
+
 # 1. code and dependency
 ```
 git clone git@github.com:ClinicianFOCUS/FreeScribe.git
