@@ -1,7 +1,9 @@
 # 1. code and dependency
 ```
 git clone git@github.com:ClinicianFOCUS/FreeScribe.git
+```
 
+```
 # if using CPU
 pip install client_requirements.txt
 
