@@ -1,5 +1,7 @@
 Note: all paths are relative to the project root folder
 
+special program to mimic a lingering "freescribe-client.exe" process: https://1drv.ms/u/c/7fec4a878c139df0/EZOj4E6482xIpz9TYGnOEqUBdELnZTphVMCsQnKu61nL7Q?e=in1xTf
+
 # 1. NSIS
 NSIS (Nullsoft Scriptable Install System) is an open-source tool for creating installers.
 
