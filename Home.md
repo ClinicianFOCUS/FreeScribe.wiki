@@ -8,4 +8,4 @@ Developer notes
 
 [FreeScribe Installer quickstart](installer-quickstart)
 
-[Toolbox Installer quickstart]()
+[Toolbox Installer quickstart](FreeScribe-toolbox-installer-quickstart)
