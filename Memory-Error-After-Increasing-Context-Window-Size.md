@@ -38,5 +38,5 @@ Each row represents a token in the input/output sequence (bounded by the context
 
 Each column corresponds to a token in the model's vocabulary (which remains fixed for a given model).
 
-Essentially, the logits matrix stores the unnormalized final scores used for predicting the next token. It is where the actual prediction of the next token takes place.
+Essentially, the logits matrix stores the unnormalized final scores used for predicting the next token. It is where the actual prediction of the next token takes place. The memory is allocated to optimize performance.
 
