@@ -35,6 +35,8 @@ This array is likely the logits matrix, a crucial component in the model’s pre
 The logits matrix is a 2D array where:
 
 Each row represents a token in the input/output sequence (bounded by the context window size).
+
 Each column corresponds to a token in the model's vocabulary (which remains fixed for a given model).
+
 Essentially, the logits matrix stores the unnormalized final scores used for predicting the next token.
 
