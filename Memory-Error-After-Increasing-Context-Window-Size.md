@@ -1,4 +1,5 @@
 Recently, we encountered a memory allocation error after increasing the context window size from 4K to 8K on a 16GB RAM laptop:
+![image](https://github.com/user-attachments/assets/406d4996-3c39-4cc5-bdf4-b952fbcd8321)
 
 
 
