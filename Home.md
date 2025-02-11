@@ -9,3 +9,5 @@ Developer notes
 [FreeScribe Installer quickstart](installer-quickstart)
 
 [Toolbox Installer quickstart](FreeScribe-toolbox-installer-quickstart)
+
+[Logits Matrix eats your memory](Memory-Error-After-Increasing-Context-Window-Size)
