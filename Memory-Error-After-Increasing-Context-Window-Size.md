@@ -1,5 +1,5 @@
 Recently, we encountered a memory allocation error after increasing the context window size from 4K to 8K on a 16GB RAM laptop:
-![image](https://github.com/user-attachments/assets/406d4996-3c39-4cc5-bdf4-b952fbcd8321)
+![image](https://github.com/user-attachments/assets/b5365039-6cab-43ca-b516-a78e6e7c0979)
 
 
 
@@ -26,16 +26,8 @@ llm_load_print_meta: n_vocab = 256000
 The error message indicates an array with shape (8192, 256000) and data type float32.
 
 Memory calculation:
-8192
-×
-256000
-×
-4
- bytes
-=
-7.8125
- GiB
 8192×256000×4 bytes=7.8125 GiB
+
 This matches the exact memory allocation request.
 This array is likely the logits matrix, a crucial component in the model’s prediction process.
 
