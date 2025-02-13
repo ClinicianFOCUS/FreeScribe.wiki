@@ -48,7 +48,7 @@ Download it here: https://huggingface.co/bartowski/gemma-2-2b-it-GGUF/blob/main/
 ![image](https://github.com/user-attachments/assets/7cadc736-451c-492f-b884-ac79e4439ae0)
 
 # 4. start client
-Activate your virtual environment, go to path `src/FreeScribe.client`, start the app by 
+Activate your virtual environment, go to path `src/FreeScribe.client`, start the app: 
 ```bash
 python client.py
 ```
