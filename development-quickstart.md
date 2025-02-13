@@ -12,6 +12,9 @@ pip install client_requirements.txt
 # if using GPU
 pip install client_requirements_nvidia.txt
 ```
+If you encountered a compilation error when installing `llama_cpp_python`, try this tutorial https://www.youtube.com/watch?v=r-05yuXTEPE
+
+It will show you how to build and install Llama.cpp from source, along the way you will solve environment/dependency issues.
 
 # 2. `__version__` file
 place a `__version__` file in `src/FreeScribe.client` folder with content like `v0.0.9466.alpha`. 
