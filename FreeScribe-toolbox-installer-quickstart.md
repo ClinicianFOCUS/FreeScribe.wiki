@@ -1,3 +1,5 @@
+Note: There's no point in installing stt/llm container in a CPU-only machine, these containers are designed for a beefy server. So you may skip toolbox if you don't have GPU.
+
 https://github.com/ClinicianFOCUS/clinicianfocus-installer/tree/main
 
 1. 
