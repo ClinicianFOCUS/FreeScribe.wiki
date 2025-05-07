@@ -1,3 +1,4 @@
+# IMPORTANT NOTE: ALL DEVELOPMENT IS DONE IN PYTHON 3.10.9.
 Note: path is relative to project root folder
 
 # 1. code and dependency
