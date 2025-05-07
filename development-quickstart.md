@@ -1,4 +1,4 @@
-# IMPORTANT NOTE: ALL DEVELOPMENT IS DONE IN PYTHON 3.10.9.
+##  **Important Note**: Make sure you have Python 3.10.9. For compatibility reasons.
 Note: path is relative to project root folder
 
 # 1. code and dependency
